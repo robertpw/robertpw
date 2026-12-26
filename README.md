@@ -11,7 +11,7 @@ These are original reference projects using synthetic data, designed to demonstr
 | Project | What it demonstrates |
 | --- | --- |
 | [Modern Data Platform](https://github.com/robertpw/modern-data-platform) | A runnable commerce warehouse with dbt, incremental modeling, data quality, and DuckDB/BigQuery targets. |
-| [AI Analytics Engine](https://github.com/robertpw/ai-analytics-engine) | Governed natural-language analytics with validated plans, role scope, parameterized SQL, and evaluation cases. |
+| [AI Analytics Engine](https://github.com/robertpw/ai-analytics-engine) | Governed natural-language analytics with validated plans, role scope, parameterized SQL, and evaluation cases. [Interactive demo](https://robertpw.github.io/ai-analytics-engine/) |
 | [Event-Driven Data Pipelines](https://github.com/robertpw/event-driven-data-pipelines) | Reliable webhook processing with deduplication, retries, recovery, and version-aware projections. |
 
 ## Areas of focus
